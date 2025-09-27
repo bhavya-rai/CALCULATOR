@@ -1,13 +1,9 @@
 const exprEl = document.getElementById("expression");
 const resultEl = document.getElementById("result");
 let expression = "";
-
-// Update display
 function updateDisplay() {
   exprEl.textContent = expression || "0";
 }
-
-// Handle button clicks
 document.querySelectorAll("button").forEach(btn => {
   btn.addEventListener("click", () => {
     const value = btn.textContent;
@@ -28,8 +24,6 @@ document.querySelectorAll("button").forEach(btn => {
     updateDisplay();
   });
 });
-
-// Calculate result
 function calculate() {
   try {
     const evalResult = eval(expression);
@@ -39,3 +33,4 @@ function calculate() {
     resultEl.textContent = "Error";
   }
 }
+
